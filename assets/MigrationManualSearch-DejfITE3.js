@@ -1,0 +1,1 @@
+import{dl as e,mn as t}from"./index-HCg0gawH.js";import{SearchAll as n}from"./SearchAll-hOY9ZAHj.js";var r=e(),i=()=>(0,r.jsx)(n,{migrationDestinationSourceIds:t.getState().destinationSourceIds});export{i as MigrationManualSearch};
