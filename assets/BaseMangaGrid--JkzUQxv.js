@@ -1,0 +1,1 @@
+import{n as e}from"./MangaGrid-B_YcdZRY.js";import{dl as t}from"./index-rl-WhcZV.js";var n=t();function r(t){let{mangas:r}=t;return(0,n.jsx)(e,{gridWrapperProps:{sx:{p:1}},...t,mangas:r})}export{r as t};
