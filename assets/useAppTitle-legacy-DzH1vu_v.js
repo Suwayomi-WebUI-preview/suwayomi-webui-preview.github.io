@@ -1,1 +1,0 @@
-System.register(["./index-legacy-Bzkuc20R.js"],function(t,e){var n,s,u,c;return t("t",function(t,e,s=[t,e]){const{setTitle:u}=n();(0,c.useLayoutEffect)(()=>("string"==typeof e?u(t,e):u(t),()=>{u("")}),s)}),{setters:[function(t){n=t.St,s=t.pl,u=t.ul}],execute:function(){c=s(u(),1)}}});
