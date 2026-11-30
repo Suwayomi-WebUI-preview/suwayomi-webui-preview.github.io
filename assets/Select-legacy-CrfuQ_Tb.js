@@ -1,1 +1,0 @@
-System.register(["./index-legacy-Dja1VlSY.js"],function(e,t){var n,r,i;return{setters:[function(e){n=e.dl,r=e.m}],execute:function(){i=n(),e("t",({children:e,maxSelectionHeightPx:t=250,...n})=>(0,i.jsx)(r,{MenuProps:{slotProps:{paper:{style:{maxHeight:t}}}},...n,children:e}))}}});

@@ -1,0 +1,1 @@
+import{C as e,S as t,dl as n}from"./index-CtXf5oYN.js";var r=n();function i({sx:n,...i}){return(0,r.jsx)(t,{...i,sx:e.mergeSx({position:`absolute`,minHeight:`fill-available`},n)})}export{i as t};
