@@ -1,0 +1,1 @@
+import{C as e,Os as t,fl as n}from"./index-DXryfmj_.js";var r=n(),i=({children:n,...i})=>(0,r.jsx)(t,{...i,sx:e.mergeSx(i.sx,{position:`relative`,height:`100%`}),children:n});export{i as t};

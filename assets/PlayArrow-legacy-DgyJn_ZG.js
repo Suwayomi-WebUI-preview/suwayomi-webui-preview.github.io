@@ -1,0 +1,1 @@
+System.register(["./index-legacy-CwKBL7SL.js"],function(e,t){var r,n,s;return{setters:[function(e){r=e.fl,n=e.rs}],execute:function(){s=r(),e("t",n((0,s.jsx)("path",{d:"M8 5v14l11-7z"}),"PlayArrow"))}}});

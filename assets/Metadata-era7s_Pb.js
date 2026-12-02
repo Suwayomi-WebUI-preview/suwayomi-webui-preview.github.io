@@ -1,0 +1,1 @@
+import{C as e,La as t,Vo as n,fl as r}from"./index-DXryfmj_.js";var i=r(),a=({title:r,value:a,stackProps:o,titleProps:s,valueProps:c})=>(0,i.jsxs)(t,{...o,sx:e.mergeSx({flexDirection:`row`,columnGap:1,flexWrap:`wrap`,alignItems:`baseline`},o?.sx),children:[(0,i.jsx)(n,{...s,sx:e.mergeSx({color:`text.secondary`},s?.sx),children:r}),(0,i.jsx)(n,{...c,children:a})]});export{a as t};

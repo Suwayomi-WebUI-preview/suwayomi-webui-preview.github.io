@@ -1,0 +1,1 @@
+System.register(["./index-legacy-CwKBL7SL.js"],function(e,t){var n,r,s;return{setters:[function(e){n=e.fl,r=e.rs}],execute:function(){s=n(),e("t",r((0,s.jsx)("path",{d:"M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6z"}),"Add"))}}});

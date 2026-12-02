@@ -1,0 +1,1 @@
+import{Os as e,dl as t,ml as n,oc as r}from"./index-DXryfmj_.js";var i=(0,n(t(),1).memo)(r(e)(({theme:e})=>({padding:e.spacing(0,1,1,1)})));export{i as t};
