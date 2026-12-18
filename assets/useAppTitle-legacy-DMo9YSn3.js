@@ -1,1 +1,0 @@
-System.register(["./index-legacy-Dz5iF6xM.js"],function(t,e){var n,s,c,i;return t("t",function(t,e,s=[t,e]){const{setTitle:c}=n();(0,i.useLayoutEffect)(()=>("string"==typeof e?c(t,e):c(t),()=>{c("")}),s)}),{setters:[function(t){n=t.St,s=t.dl,c=t.ml}],execute:function(){i=c(s(),1)}}});

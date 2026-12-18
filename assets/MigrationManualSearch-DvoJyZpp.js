@@ -1,1 +1,0 @@
-import{fl as e,mn as t}from"./index-DKpTsEDT.js";import{SearchAll as n}from"./SearchAll-CXLJfx-q.js";var r=e(),i=()=>(0,r.jsx)(n,{migrationDestinationSourceIds:t.getState().destinationSourceIds});export{i as MigrationManualSearch};
