@@ -1,1 +1,0 @@
-import{St as e,dl as t,ml as n}from"./index-DSp2RJkj.js";var r=n(t(),1);function i(t,n,i=[t,n]){let{setTitle:a}=e();(0,r.useLayoutEffect)(()=>(typeof n==`string`?a(t,n):a(t),()=>{a(``)}),i)}export{i as t};

@@ -1,1 +1,0 @@
-import{t as e}from"./useAppTitle-DrINsY_a.js";import{t}from"./useAppAction-DVTpRE7f.js";var n=(n,r,i)=>{e(n),t(r,i)};export{n as t};
