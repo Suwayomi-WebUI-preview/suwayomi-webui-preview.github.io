@@ -1,0 +1,1 @@
+import{m as e,pl as t}from"./index-CM5mDmbK.js";var n=t(),r=({children:t,maxSelectionHeightPx:r=250,...i})=>(0,n.jsx)(e,{MenuProps:{slotProps:{paper:{style:{maxHeight:r}}}},...i,children:t});export{r as t};

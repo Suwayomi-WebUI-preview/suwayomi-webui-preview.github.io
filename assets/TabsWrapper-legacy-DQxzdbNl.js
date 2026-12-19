@@ -1,1 +1,0 @@
-System.register(["./index-legacy-DhzDxZJt.js"],function(e,t){var i,n,r,s;return{setters:[function(e){i=e.C,n=e.Os,r=e.fl}],execute:function(){s=r(),e("t",({children:e,...t})=>(0,s.jsx)(n,{...t,sx:i.mergeSx(t.sx,{position:"relative",height:"100%"}),children:e}))}}});

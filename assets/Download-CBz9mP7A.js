@@ -1,0 +1,1 @@
+import{is as e,pl as t}from"./index-CM5mDmbK.js";var n=e((0,t().jsx)(`path`,{d:`M5 20h14v-2H5zM19 9h-4V3H9v6H5l7 7z`}),`Download`);export{n as t};

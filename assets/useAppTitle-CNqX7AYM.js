@@ -1,0 +1,1 @@
+import{fl as e,hl as t,xt as n}from"./index-CM5mDmbK.js";var r=t(e(),1);function i(e,t,i=[e,t]){let{setTitle:a}=n();(0,r.useLayoutEffect)(()=>(typeof t==`string`?a(e,t):a(e),()=>{a(``)}),i)}export{i as t};

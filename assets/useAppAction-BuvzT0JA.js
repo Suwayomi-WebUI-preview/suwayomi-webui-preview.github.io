@@ -1,0 +1,1 @@
+import{Ft as e,fl as t,hl as n,xt as r}from"./index-CM5mDmbK.js";var i=n(t(),1),a=(t,n=e)=>{let{setAction:a}=r();(0,i.useEffect)(()=>(a(t),()=>a(null)),n)};export{a as t};

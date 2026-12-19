@@ -1,0 +1,1 @@
+System.register(["./index-legacy-q84ZTEEt.js"],function(e,t){var n,s,i;return{setters:[function(e){n=e.is,s=e.pl}],execute:function(){i=s(),e("t",n((0,i.jsx)("path",{d:"M5 20h14v-2H5zM19 9h-4V3H9v6H5l7 7z"}),"Download"))}}});

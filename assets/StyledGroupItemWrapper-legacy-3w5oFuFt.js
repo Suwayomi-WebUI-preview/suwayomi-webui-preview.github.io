@@ -1,0 +1,1 @@
+System.register(["./index-legacy-q84ZTEEt.js"],function(e,t){var n,s,c,i,r;return{setters:[function(e){n=e.fl,s=e.hl,c=e.ks,i=e.sc}],execute:function(){r=s(n(),1),e("t",(0,r.memo)(i(c)(({theme:e})=>({padding:e.spacing(0,1,1,1)}))))}}});

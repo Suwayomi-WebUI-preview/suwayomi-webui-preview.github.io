@@ -1,0 +1,1 @@
+System.register(["./index-legacy-q84ZTEEt.js"],function(e,t){var n,r,i;return{setters:[function(e){n=e.m,r=e.pl}],execute:function(){i=r(),e("t",({children:e,maxSelectionHeightPx:t=250,...r})=>(0,i.jsx)(n,{MenuProps:{slotProps:{paper:{style:{maxHeight:t}}}},...r,children:e}))}}});

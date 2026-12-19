@@ -1,1 +1,0 @@
-import{fl as e,m as t}from"./index-ebC3MBOD.js";var n=e(),r=({children:e,maxSelectionHeightPx:r=250,...i})=>(0,n.jsx)(t,{MenuProps:{slotProps:{paper:{style:{maxHeight:r}}}},...i,children:e});export{r as t};

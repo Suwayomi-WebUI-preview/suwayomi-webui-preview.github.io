@@ -1,0 +1,1 @@
+System.register(["./index-legacy-q84ZTEEt.js"],function(e,t){var n,r,s;return{setters:[function(e){n=e.is,r=e.pl}],execute:function(){s=r(),e("t",n((0,s.jsx)("path",{d:"M8 5v14l11-7z"}),"PlayArrow"))}}});

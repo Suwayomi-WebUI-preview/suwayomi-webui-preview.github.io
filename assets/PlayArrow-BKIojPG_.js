@@ -1,0 +1,1 @@
+import{is as e,pl as t}from"./index-CM5mDmbK.js";var n=e((0,t().jsx)(`path`,{d:`M8 5v14l11-7z`}),`PlayArrow`);export{n as t};

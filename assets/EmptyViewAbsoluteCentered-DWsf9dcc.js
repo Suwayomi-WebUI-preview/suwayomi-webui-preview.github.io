@@ -1,0 +1,1 @@
+import{Ia as e,S as t,pl as n}from"./index-CM5mDmbK.js";var r=n();function i({sx:n,...i}){return(0,r.jsx)(t,{...i,sx:e.mergeSx({position:`absolute`,minHeight:`fill-available`},n)})}export{i as t};

@@ -1,0 +1,1 @@
+import{fl as e,hl as t,ks as n,sc as r}from"./index-CM5mDmbK.js";var i=(0,t(e(),1).memo)(r(n)(({theme:e})=>({padding:e.spacing(0,1,1,1)})));export{i as t};

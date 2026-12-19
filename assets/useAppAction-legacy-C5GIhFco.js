@@ -1,0 +1,1 @@
+System.register(["./index-legacy-q84ZTEEt.js"],function(t,e){var n,c,s,u,f;return{setters:[function(t){n=t.Ft,c=t.fl,s=t.hl,u=t.xt}],execute:function(){f=s(c(),1),t("t",(t,e=n)=>{const{setAction:c}=u();(0,f.useEffect)(()=>(c(t),()=>c(null)),e)})}}});
