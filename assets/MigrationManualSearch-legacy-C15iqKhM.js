@@ -1,1 +1,0 @@
-System.register(["./index-legacy-BXqpyCG1.js","./SearchAll-legacy-C8xuXXIC.js"],function(e,t){var n,i,a,r;return{setters:[function(e){n=e.fl,i=e.mn},function(e){a=e.SearchAll}],execute:function(){r=n(),e("MigrationManualSearch",()=>(0,r.jsx)(a,{migrationDestinationSourceIds:i.getState().destinationSourceIds}))}}});
